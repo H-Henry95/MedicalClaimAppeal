@@ -1,7 +1,7 @@
 # Medical Claim Appeals — Multi-Agent AI System
 
-A portfolio project that demonstrates an Agentic AI architecture for healthcare
-Revenue Cycle Management (RCM). It takes a denied insurance claim and runs it
+A portfolio project that demonstrates an **Agentic AI architecture for healthcare
+Revenue Cycle Management (RCM)**. It takes a denied insurance claim and runs it
 through a pipeline of specialized AI agents that retrieve relevant payer
 policies, reason over a clinical knowledge graph, draft an appeal letter, and
 validate the output before it would ever reach a human.
@@ -33,10 +33,10 @@ and the project runs locally with no infrastructure. Migration notes are in
 
 ## What it does
 
-Input: a denied claim (denial code, CPT code, payer, patient context) plus a
+**Input:** a denied claim (denial code, CPT code, payer, patient context) plus a
 clinical note explaining why the procedure was medically necessary.
 
-Pipeline:
+**Pipeline:**
 
 ```
               ┌──────────────────────┐
@@ -62,7 +62,7 @@ Pipeline:
                     final appeal
 ```
 
-Output: A structured appeal package — the drafted letter, the policies it
+**Output:** a structured appeal package — the drafted letter, the policies it
 cites, the KG paths it relied on, and a validation report.
 
 ---
